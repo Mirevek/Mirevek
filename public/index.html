@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mirevek — Desarrollo web y soluciones digitales en República Dominicana</title>
+  <meta name="description" content="Mirevek diseña y desarrolla sitios web, aplicaciones web y auditorías para negocios en República Dominicana y el exterior. Alcance, plazos y presupuesto por escrito.">
+  <meta name="theme-color" content="#f4f1ea">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <!-- Dominio asumido: https://mirevek.com — reemplázalo si es otro (ver docs/CONFIGURACION.md) -->
+  <link rel="canonical" href="https://mirevek.com/">
+  <link rel="alternate" hreflang="es" href="https://mirevek.com/">
+  <link rel="alternate" hreflang="x-default" href="https://mirevek.com/">
+  <!-- Futuro: <link rel="alternate" hreflang="en" href="https://mirevek.com/en/"> -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:site_name" content="Mirevek">
+  <meta property="og:title" content="Mirevek — Desarrollo web y soluciones digitales">
+  <meta property="og:description" content="Sitios web, aplicaciones y auditorías con alcance, plazos y presupuesto por escrito.">
+  <meta property="og:url" content="https://mirevek.com/">
+  <meta property="og:image" content="https://mirevek.com/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mirevek — desarrollo web y soluciones digitales">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mirevek — Desarrollo web y soluciones digitales">
+  <meta name="twitter:description" content="Sitios web, aplicaciones y auditorías con alcance, plazos y presupuesto por escrito.">
+  <meta name="twitter:image" content="https://mirevek.com/assets/img/og-image.png">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Geist+Mono:wght@400..500&display=swap">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://mirevek.com/#organization",
+        "name": "Mirevek",
+        "url": "https://mirevek.com/",
+        "description": "Estudio de desarrollo web y soluciones digitales: sitios web, aplicaciones web, auditorías y mantenimiento.",
+        "areaServed": [{ "@type": "Country", "name": "República Dominicana" }, { "@type": "Place", "name": "Internacional" }],
+        "knowsLanguage": "es",
+        "serviceType": ["Desarrollo web", "Aplicaciones web", "Auditoría web", "Mantenimiento web"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mirevek.com/#website",
+        "url": "https://mirevek.com/",
+        "name": "Mirevek",
+        "inLanguage": "es",
+        "publisher": { "@id": "https://mirevek.com/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "¿Cuánto cuesta desarrollar una página web?", "acceptedAnswer": { "@type": "Answer", "text": "Depende del alcance: número de páginas, funciones, contenido y diseño. Tras conocer tu proyecto enviamos una propuesta por escrito con precio, plazos y entregables." } },
+          { "@type": "Question", "name": "¿Cuánto tiempo tarda un proyecto?", "acceptedAnswer": { "@type": "Answer", "text": "Depende del alcance y de la rapidez con que se entregue el contenido. El plazo se define por escrito en la etapa de planificación." } },
+          { "@type": "Question", "name": "¿Necesito contratar un dominio?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. El dominio y el hosting son servicios aparte, normalmente de pago anual, y deben quedar a tu nombre. Te ayudamos a elegirlos y configurarlos." } },
+          { "@type": "Question", "name": "¿La página funciona en teléfonos?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Diseñamos primero para móviles y probamos en distintos tamaños de pantalla antes de entregar." } },
+          { "@type": "Question", "name": "¿Puedo modificar el contenido posteriormente?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Definimos al inicio cómo se actualizará el contenido: por tu cuenta mediante un panel o con nuestro apoyo bajo un plan de mantenimiento." } },
+          { "@type": "Question", "name": "¿Ofrecen mantenimiento?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Ofrecemos actualizaciones, corrección de errores, mejoras y soporte técnico según el plan acordado." } },
+          { "@type": "Question", "name": "¿Qué necesito proporcionar para comenzar?", "acceptedAnswer": { "@type": "Answer", "text": "Información sobre tu negocio y tus objetivos y, si los tienes, logotipo, textos e imágenes. Si algo falta, te ayudamos a definirlo." } },
+          { "@type": "Question", "name": "¿También desarrollan aplicaciones web?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Desarrollamos dashboards, sistemas administrativos, sistemas de reservas y aplicaciones personalizadas." } },
+          { "@type": "Question", "name": "¿Cómo funcionan las auditorías?", "acceptedAnswer": { "@type": "Answer", "text": "Revisamos rendimiento, SEO técnico y accesibilidad y entregamos un informe con hallazgos priorizados. La revisión de seguridad solo se realiza con autorización escrita y alcance definido." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Iconos (estilo trazo, 24 px). Se usan solo donde comunican algo. -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-window" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#inicio" aria-label="Mirevek, ir al inicio">
+        <svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect width="34" height="34" rx="7" class="f-ink"/><path d="M9 25V10l8 10 8-10v15" class="f-none s-paper" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/><rect x="22.4" y="6.6" width="5.2" height="5.2" class="f-signal"/></svg>
+        <span>MIREVEK<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span></button>
+      <nav class="nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li><a class="btn btn--dark btn--sm" href="#contacto">Solicitar cotización <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" data-nav="inicio" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="badge">Estudio de desarrollo web</p>
+            <h1 id="hero-title">Webs que cargan rápido, se entienden y <em>se pueden mantener.</em></h1>
+            <p class="hero-lead">Mirevek diseña y programa sitios web, aplicaciones y auditorías para negocios en República Dominicana y en el exterior. Antes de escribir código, acordamos por escrito el alcance, los plazos y el presupuesto.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#contacto">Solicitar cotización <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="text-link" href="#servicios">Explorar servicios <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14m0 0-6-6m6 6 6-6"/></svg></a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <svg class="blueprint" viewBox="0 0 560 440" focusable="false">
+              <!-- Marco del navegador -->
+              <rect class="f-white s-ink bp-draw d1" pathLength="1" x="40" y="36" width="440" height="340" rx="10" stroke-width="1.5"/>
+              <path class="f-none s-line bp-draw d2" pathLength="1" d="M40 72h440" stroke-width="1.2"/>
+              <circle class="f-none s-ink bp-fade d2" cx="60" cy="54" r="4" stroke-width="1.2"/>
+              <circle class="f-none s-ink bp-fade d2" cx="76" cy="54" r="4" stroke-width="1.2"/>
+              <circle class="f-none s-ink bp-fade d2" cx="92" cy="54" r="4" stroke-width="1.2"/>
+              <rect class="f-none s-line bp-fade d2" x="120" y="44" width="210" height="20" rx="10" stroke-width="1.2"/>
+              <!-- Rejilla de columnas -->
+              <path class="bp-guide f-none bp-fade d2" d="M64 80v288M130 80v288M196 80v288M262 80v288M328 80v288M394 80v288M460 80v288"/>
+              <!-- Navegación de la página -->
+              <rect class="f-ink bp-fade d3" x="64" y="90" width="16" height="16" rx="3"/>
+              <rect class="f-line bp-fade d3" x="96" y="96" width="34" height="4" rx="2"/>
+              <rect class="f-line bp-fade d3" x="140" y="96" width="34" height="4" rx="2"/>
+              <rect class="f-line bp-fade d3" x="184" y="96" width="34" height="4" rx="2"/>
+              <rect class="f-none s-ink bp-fade d3" x="404" y="90" width="56" height="16" rx="8" stroke-width="1.2"/>
+              <!-- Titular -->
+              <rect class="f-ink bp-fade d3" x="64" y="134" width="236" height="16" rx="3"/>
+              <rect class="f-ink bp-fade d4" x="64" y="158" width="150" height="16" rx="3"/>
+              <rect class="f-signal bp-fade d4" x="222" y="158" width="70" height="16" rx="3"/>
+              <rect class="f-line bp-fade d4" x="64" y="192" width="224" height="6" rx="3"/>
+              <rect class="f-line bp-fade d4" x="64" y="206" width="196" height="6" rx="3"/>
+              <rect class="f-line bp-fade d5" x="64" y="220" width="140" height="6" rx="3"/>
+              <!-- Botones -->
+              <rect class="f-signal bp-fade d5" x="64" y="244" width="112" height="34" rx="6"/>
+              <rect class="f-ink bp-fade d5" x="80" y="258" width="52" height="5" rx="2.5"/>
+              <rect class="f-none s-ink bp-draw d5" pathLength="1" x="186" y="244" width="92" height="34" rx="6" stroke-width="1.2"/>
+              <text class="svg-text bp-fade d6" x="290" y="265">← CTA</text>
+              <!-- Bloque de imagen -->
+              <rect class="f-paper2 s-ink bp-draw d4" pathLength="1" x="312" y="124" width="148" height="104" rx="6" stroke-width="1.2"/>
+              <path class="f-none s-line bp-fade d5" d="M312 124 460 228M460 124 312 228" stroke-width="1"/>
+              <circle class="f-none s-ink bp-fade d5" cx="386" cy="176" r="16" stroke-width="1.2"/>
+              <!-- Tarjetas -->
+              <rect class="f-none s-ink bp-draw d6" pathLength="1" x="64" y="300" width="120" height="56" rx="6" stroke-width="1.2"/>
+              <rect class="f-none s-ink bp-draw d6" pathLength="1" x="202" y="300" width="120" height="56" rx="6" stroke-width="1.2"/>
+              <rect class="f-none s-ink bp-draw d7" pathLength="1" x="340" y="300" width="120" height="56" rx="6" stroke-width="1.2"/>
+              <rect class="f-ink bp-fade d7" x="76" y="313" width="40" height="5" rx="2.5"/>
+              <rect class="f-line bp-fade d7" x="76" y="327" width="86" height="4" rx="2"/>
+              <rect class="f-line bp-fade d7" x="76" y="337" width="60" height="4" rx="2"/>
+              <rect class="f-ink bp-fade d7" x="214" y="313" width="40" height="5" rx="2.5"/>
+              <rect class="f-line bp-fade d7" x="214" y="327" width="86" height="4" rx="2"/>
+              <rect class="f-line bp-fade d7" x="214" y="337" width="60" height="4" rx="2"/>
+              <rect class="f-ink bp-fade d7" x="352" y="313" width="40" height="5" rx="2.5"/>
+              <rect class="f-line bp-fade d7" x="352" y="327" width="86" height="4" rx="2"/>
+              <rect class="f-line bp-fade d7" x="352" y="337" width="60" height="4" rx="2"/>
+              <!-- Anotaciones técnicas -->
+              <path class="f-none s-line bp-fade d6" d="M64 394v8h396v-8" stroke-width="1"/>
+              <text class="svg-text bp-fade d6" x="262" y="422" text-anchor="middle">REJILLA 12 COL · BASE 8 PX</text>
+              <path class="f-none s-ink bp-fade d3" d="M22 36v340M17 36h10M17 376h10" stroke-width="1"/>
+              <text class="svg-text bp-fade d3" transform="translate(8 206) rotate(-90)" text-anchor="middle">320 → 1920 PX</text>
+              <path class="f-none s-line bp-fade d6" d="M462 176h30" stroke-width="1"/>
+              <text class="svg-text bp-fade d6" x="498" y="180">MEDIA</text>
+              <!-- Cursor que pulsa el botón -->
+              <circle class="bp-ripple f-none s-signal" cx="120" cy="261" r="26" stroke-width="1.5"/>
+              <g class="bp-cursor"><path d="M0 0v16l4.5-4 3 7 2.5-1-3-7h6z" class="f-ink s-paper" stroke-width="1.2" stroke-linejoin="round"/></g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="principles">
+          <ul class="principles-list" aria-label="Cómo trabajamos">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Alcance y precio por escrito</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Diseño responsive</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Código mantenible</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Pruebas antes de entregar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICIOS ===================== -->
+    <section class="section" id="servicios" data-nav="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="section-label mono">01 — Servicios</p>
+          <h2 id="servicios-title">Cuatro formas de ayudarte a trabajar mejor en internet.</h2>
+          <p class="section-lead">Cada servicio parte de un problema concreto de tu negocio. Esto es lo que resuelve y lo que recibes.</p>
+        </header>
+
+        <div class="service-list">
+          <article class="service" data-reveal>
+            <div class="service-index"><span class="mono">01</span><svg class="icon" aria-hidden="true"><use href="#i-window"/></svg></div>
+            <div class="service-main">
+              <h3>Desarrollo web</h3>
+              <p class="service-problem"><strong>Resuelve</strong>Tu negocio necesita una presencia clara en internet y una forma sencilla de que te contacten o te compren.</p>
+              <a class="text-link" href="#contacto" data-service="Desarrollo web">Cotizar desarrollo web <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="service-detail">
+              <div class="service-receive">
+                <h4>Qué recibes</h4>
+                <ul class="check-list">
+                  <li>Un sitio responsive, estructurado y fácil de leer.</li>
+                  <li>Textos y secciones ordenados según tus objetivos.</li>
+                  <li>Formulario de contacto y botones de acción que funcionan.</li>
+                  <li>Optimización técnica básica para buscadores.</li>
+                  <li>Publicación y una guía para administrarlo.</li>
+                </ul>
+              </div>
+              <div class="service-types">
+                <h4>Tipos de proyecto</h4>
+                <div class="chips"><span class="chip">Landing pages</span><span class="chip">Páginas corporativas</span><span class="chip">Sitios comerciales</span><span class="chip">Tiendas online*</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service-index"><span class="mono">02</span><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></div>
+            <div class="service-main">
+              <h3>Aplicaciones web</h3>
+              <p class="service-problem"><strong>Resuelve</strong>Procesos que hoy haces con hojas de cálculo, mensajes sueltos o a mano y que te quitan tiempo.</p>
+              <a class="text-link" href="#contacto" data-service="Aplicación web">Cotizar una aplicación <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="service-detail">
+              <div class="service-receive">
+                <h4>Qué recibes</h4>
+                <ul class="check-list">
+                  <li>Una aplicación a la medida de tu forma de trabajar.</li>
+                  <li>Acceso por usuario cuando el proyecto lo requiere.</li>
+                  <li>Versiones de revisión para validar antes del lanzamiento.</li>
+                  <li>Documentación de uso y del código, según lo acordado.</li>
+                </ul>
+              </div>
+              <div class="service-types">
+                <h4>Tipos de proyecto</h4>
+                <div class="chips"><span class="chip">Dashboards</span><span class="chip">Sistemas administrativos</span><span class="chip">Sistemas de reservas</span><span class="chip">Apps personalizadas</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service-index"><span class="mono">03</span><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></div>
+            <div class="service-main">
+              <h3>Auditorías web</h3>
+              <p class="service-problem"><strong>Resuelve</strong>No sabes por qué tu sitio es lento, no aparece como esperas en buscadores o resulta difícil de usar.</p>
+              <a class="text-link" href="#contacto" data-service="Auditoría web">Solicitar una auditoría <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="service-detail">
+              <div class="service-receive">
+                <h4>Qué recibes</h4>
+                <ul class="check-list">
+                  <li>Un informe con hallazgos ordenados por prioridad.</li>
+                  <li>Recomendaciones concretas y comprensibles.</li>
+                  <li>Una explicación de los resultados y los siguientes pasos.</li>
+                </ul>
+              </div>
+              <div class="service-types">
+                <h4>Qué revisamos</h4>
+                <div class="chips"><span class="chip">Rendimiento</span><span class="chip">SEO técnico</span><span class="chip">Accesibilidad</span><span class="chip">Seguridad**</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service" data-reveal>
+            <div class="service-index"><span class="mono">04</span><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg></div>
+            <div class="service-main">
+              <h3>Mantenimiento</h3>
+              <p class="service-problem"><strong>Resuelve</strong>Tu sitio se desactualiza, deja de funcionar o necesita cambios y no sabes a quién acudir.</p>
+              <a class="text-link" href="#contacto" data-service="Mantenimiento">Consultar planes <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="service-detail">
+              <div class="service-receive">
+                <h4>Qué recibes</h4>
+                <ul class="check-list">
+                  <li>Actualizaciones y revisiones periódicas acordadas.</li>
+                  <li>Corrección de errores cuando aparecen.</li>
+                  <li>Mejoras y cambios de contenido según el plan.</li>
+                  <li>Soporte técnico según el plan contratado.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="form-help" data-reveal>* Cuando el proyecto lo requiere. &nbsp;** La revisión de seguridad solo se realiza con autorización escrita del titular del sitio y un alcance definido.</p>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESO ===================== -->
+    <section class="section on-dark" id="proceso" data-nav="servicios" aria-labelledby="proceso-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="section-label mono">02 — Proceso</p>
+          <h2 id="proceso-title">Seis etapas. <span class="accent">Sin sorpresas.</span></h2>
+          <p class="section-lead">Sabrás en qué etapa estamos, qué sigue y qué necesitamos de ti en cada momento.</p>
+        </header>
+        <ol class="process-grid">
+          <li class="step" data-reveal data-delay="1"><span class="step-no">01</span><h3>Descubrimiento</h3><p>Entendemos tu negocio, tus clientes y qué debe lograr el proyecto.</p><p class="step-out"><span>Entregable</span>Resumen de necesidades y objetivos</p></li>
+          <li class="step" data-reveal data-delay="2"><span class="step-no">02</span><h3>Planificación</h3><p>Definimos alcance, funciones, tecnologías, plazos y presupuesto.</p><p class="step-out"><span>Entregable</span>Propuesta por escrito</p></li>
+          <li class="step" data-reveal data-delay="3"><span class="step-no">03</span><h3>Diseño</h3><p>Estructuramos la interfaz y creamos la experiencia visual. Lo ves y lo apruebas antes de programar.</p><p class="step-out"><span>Entregable</span>Diseño de las pantallas clave</p></li>
+          <li class="step" data-reveal data-delay="1"><span class="step-no">04</span><h3>Desarrollo</h3><p>Construimos la solución con código ordenado y fácil de mantener.</p><p class="step-out"><span>Entregable</span>Versión de revisión en línea</p></li>
+          <li class="step" data-reveal data-delay="2"><span class="step-no">05</span><h3>Pruebas</h3><p>Revisamos funcionamiento, rendimiento, accesibilidad y compatibilidad.</p><p class="step-out"><span>Entregable</span>Lista de verificación completada</p></li>
+          <li class="step" data-reveal data-delay="3"><span class="step-no">06</span><h3>Entrega</h3><p>Publicamos el proyecto y te explicamos cómo administrarlo.</p><p class="step-out"><span>Entregable</span>Proyecto publicado y documentación</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PROYECTOS ===================== -->
+    <section class="section section--alt" id="proyectos" data-nav="proyectos" aria-labelledby="proyectos-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="section-label mono">03 — Proyectos</p>
+          <h2 id="proyectos-title">Conceptos que muestran cómo trabajamos.</h2>
+          <p class="section-lead">Todavía no publicamos casos de clientes. Estas piezas son demostraciones con datos ficticios para enseñar el tipo de solución que construimos.</p>
+        </header>
+
+        <p class="projects-note" data-reveal><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg><span>Los proyectos de esta sección son <strong>conceptos demostrativos</strong>, no trabajos realizados para clientes.</span></p>
+
+        <div class="projects-grid">
+          <!-- A: Barbería -->
+          <article class="project project--wide" data-reveal>
+            <div class="project-visual">
+              <svg viewBox="0 0 640 416" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs><clipPath id="pole-clip"><rect x="470" y="84" width="46" height="250" rx="23"/></clipPath></defs>
+                <rect width="640" height="416" class="f-paper3"/>
+                <rect x="70" y="40" width="500" height="336" rx="10" class="f-ink"/>
+                <rect x="94" y="64" width="14" height="14" rx="3" class="f-signal"/>
+                <rect x="120" y="68" width="40" height="6" rx="3" class="f-ink2"/>
+                <rect x="170" y="68" width="40" height="6" rx="3" class="f-ink2"/>
+                <rect x="94" y="120" width="260" height="22" rx="4" class="f-paper"/>
+                <rect x="94" y="152" width="190" height="22" rx="4" class="f-paper"/>
+                <rect x="94" y="196" width="230" height="7" rx="3.5" class="f-ink2"/>
+                <rect x="94" y="212" width="190" height="7" rx="3.5" class="f-ink2"/>
+                <rect x="94" y="240" width="120" height="36" rx="6" class="f-signal"/>
+                <rect x="224" y="240" width="100" height="36" rx="6" class="f-none s-line"/>
+                <g clip-path="url(#pole-clip)">
+                  <rect x="470" y="84" width="46" height="250" class="f-paper"/>
+                  <path class="f-signal" d="M470 104 516 84v24l-46 20z"/><path class="f-signal" d="M470 152 516 132v24l-46 20z"/><path class="f-signal" d="M470 200 516 180v24l-46 20z"/><path class="f-signal" d="M470 248 516 228v24l-46 20z"/><path class="f-signal" d="M470 296 516 276v24l-46 20z"/>
+                </g>
+                <rect x="94" y="310" width="110" height="46" rx="6" class="f-ink2"/><rect x="214" y="310" width="110" height="46" rx="6" class="f-ink2"/><rect x="334" y="310" width="110" height="46" rx="6" class="f-ink2"/>
+                <rect x="106" y="322" width="46" height="5" rx="2.5" class="f-paper"/><rect x="106" y="334" width="30" height="5" rx="2.5" class="f-line"/>
+                <rect x="226" y="322" width="46" height="5" rx="2.5" class="f-paper"/><rect x="226" y="334" width="30" height="5" rx="2.5" class="f-line"/>
+                <rect x="346" y="322" width="46" height="5" rx="2.5" class="f-paper"/><rect x="346" y="334" width="30" height="5" rx="2.5" class="f-line"/>
+              </svg>
+              <span class="badge">Concepto demostrativo</span>
+            </div>
+            <div class="project-body">
+              <p class="project-cat mono">Negocio local · Sitio web</p>
+              <h3>Sitio para una barbería</h3>
+              <p>Presenta servicios, horarios y ubicación, y facilita pedir una cita sin llamadas ni mensajes perdidos.</p>
+              <dl class="project-meta">
+                <div><dt>Funcionalidades</dt><dd>Catálogo de servicios · Solicitud de cita por WhatsApp · Horarios y mapa</dd></div>
+                <div><dt>Stack previsto</dt><dd class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- B: Restaurante -->
+          <article class="project project--narrow" data-reveal data-delay="1">
+            <div class="project-visual">
+              <svg viewBox="0 0 640 416" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <rect width="640" height="416" class="f-paper3"/>
+                <rect x="110" y="40" width="420" height="336" rx="10" class="f-white s-ink" stroke-width="1.5"/>
+                <rect x="138" y="72" width="70" height="6" rx="3" class="f-signal"/>
+                <rect x="138" y="94" width="190" height="20" rx="4" class="f-ink"/>
+                <rect x="138" y="122" width="140" height="20" rx="4" class="f-ink"/>
+                <rect x="138" y="160" width="170" height="6" rx="3" class="f-line"/>
+                <rect x="138" y="174" width="130" height="6" rx="3" class="f-line"/>
+                <rect x="138" y="198" width="96" height="30" rx="6" class="f-ink"/>
+                <circle cx="418" cy="152" r="62" class="f-paper2 s-ink" stroke-width="1.5"/>
+                <circle cx="418" cy="152" r="42" class="f-white s-line" stroke-width="1.2"/>
+                <circle cx="418" cy="152" r="14" class="f-signal"/>
+                <path d="M138 262h364M138 300h364M138 338h364" class="f-none s-line" stroke-width="1"/>
+                <rect x="138" y="270" width="96" height="6" rx="3" class="f-ink"/><rect x="450" y="270" width="52" height="6" rx="3" class="f-signal"/>
+                <rect x="138" y="308" width="120" height="6" rx="3" class="f-ink"/><rect x="450" y="308" width="52" height="6" rx="3" class="f-signal"/>
+                <rect x="138" y="346" width="80" height="6" rx="3" class="f-ink"/><rect x="450" y="346" width="52" height="6" rx="3" class="f-signal"/>
+              </svg>
+              <span class="badge">Concepto demostrativo</span>
+            </div>
+            <div class="project-body">
+              <p class="project-cat mono">Negocio local · Sitio web</p>
+              <h3>Sitio para un restaurante</h3>
+              <p>Un menú digital claro y una forma directa de reservar mesa desde el teléfono.</p>
+              <dl class="project-meta">
+                <div><dt>Funcionalidades</dt><dd>Menú por categorías · Solicitud de reserva · Galería</dd></div>
+                <div><dt>Stack previsto</dt><dd class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- C: Landing de producto -->
+          <article class="project project--narrow" data-reveal>
+            <div class="project-visual">
+              <svg viewBox="0 0 640 416" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <rect width="640" height="416" class="f-paper3"/>
+                <rect x="110" y="40" width="420" height="336" rx="10" class="f-ink"/>
+                <rect x="138" y="70" width="14" height="14" rx="3" class="f-signal"/>
+                <rect x="138" y="116" width="250" height="22" rx="4" class="f-paper"/>
+                <rect x="138" y="146" width="180" height="22" rx="4" class="f-paper"/>
+                <rect x="138" y="188" width="210" height="6" rx="3" class="f-line"/>
+                <rect x="138" y="202" width="160" height="6" rx="3" class="f-line"/>
+                <rect x="138" y="226" width="176" height="34" rx="17" class="f-none s-line"/>
+                <rect x="146" y="231" width="104" height="24" rx="12" class="f-ink2"/>
+                <rect x="258" y="231" width="50" height="24" rx="12" class="f-signal"/>
+                <rect x="138" y="288" width="108" height="64" rx="6" class="f-none s-line"/>
+                <rect x="266" y="282" width="108" height="76" rx="6" class="f-none s-signal" stroke-width="2"/>
+                <rect x="394" y="288" width="108" height="64" rx="6" class="f-none s-line"/>
+                <rect x="150" y="300" width="36" height="5" rx="2.5" class="f-paper"/><rect x="278" y="296" width="36" height="5" rx="2.5" class="f-signal"/><rect x="406" y="300" width="36" height="5" rx="2.5" class="f-paper"/>
+                <circle cx="454" cy="150" r="46" class="f-none s-line" stroke-width="1.2"/><circle cx="454" cy="150" r="26" class="f-signal"/>
+              </svg>
+              <span class="badge">Concepto demostrativo</span>
+            </div>
+            <div class="project-body">
+              <p class="project-cat mono">Producto digital · Landing page</p>
+              <h3>Landing page de producto</h3>
+              <p>Una página enfocada en explicar una propuesta de valor y captar contactos interesados.</p>
+              <dl class="project-meta">
+                <div><dt>Funcionalidades</dt><dd>Propuesta de valor · Planes de ejemplo · Lista de espera</dd></div>
+                <div><dt>Stack previsto</dt><dd class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- D: Dashboard -->
+          <article class="project project--wide" data-reveal data-delay="1">
+            <div class="project-visual">
+              <svg viewBox="0 0 640 416" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <rect width="640" height="416" class="f-paper3"/>
+                <rect x="70" y="40" width="500" height="336" rx="10" class="f-white s-ink" stroke-width="1.5"/>
+                <path d="M70 50a10 10 0 0 1 10-10h86v336H80a10 10 0 0 1-10-10z" class="f-ink"/>
+                <rect x="88" y="66" width="14" height="14" rx="3" class="f-signal"/>
+                <rect x="88" y="108" width="62" height="6" rx="3" class="f-paper"/><rect x="88" y="132" width="50" height="6" rx="3" class="f-line"/><rect x="88" y="156" width="58" height="6" rx="3" class="f-line"/><rect x="88" y="180" width="44" height="6" rx="3" class="f-line"/>
+                <rect x="186" y="62" width="110" height="64" rx="6" class="f-paper2"/><rect x="308" y="62" width="110" height="64" rx="6" class="f-paper2"/><rect x="430" y="62" width="120" height="64" rx="6" class="f-paper2"/>
+                <rect x="198" y="76" width="38" height="5" rx="2.5" class="f-line"/><rect x="198" y="92" width="62" height="14" rx="3" class="f-ink"/>
+                <rect x="320" y="76" width="38" height="5" rx="2.5" class="f-line"/><rect x="320" y="92" width="50" height="14" rx="3" class="f-ink"/>
+                <rect x="442" y="76" width="38" height="5" rx="2.5" class="f-line"/><rect x="442" y="92" width="70" height="14" rx="3" class="f-signal"/>
+                <rect x="186" y="142" width="232" height="114" rx="6" class="f-none s-line"/>
+                <rect x="204" y="206" width="22" height="38" class="f-ink"/><rect x="238" y="186" width="22" height="58" class="f-ink"/><rect x="272" y="196" width="22" height="48" class="f-ink"/><rect x="306" y="166" width="22" height="78" class="f-signal"/><rect x="340" y="180" width="22" height="64" class="f-ink"/><rect x="374" y="156" width="22" height="88" class="f-ink"/>
+                <rect x="430" y="142" width="120" height="114" rx="6" class="f-none s-line"/>
+                <path d="M442 236 466 214l22 10 24-34 26 12" class="f-none s-signal" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="186" y="272" width="364" height="86" rx="6" class="f-none s-line"/>
+                <path d="M186 300h364M186 328h364" class="f-none s-line" stroke-width="1"/>
+                <rect x="200" y="282" width="70" height="5" rx="2.5" class="f-ink"/><rect x="330" y="282" width="50" height="5" rx="2.5" class="f-line"/><rect x="480" y="282" width="52" height="5" rx="2.5" class="f-line"/>
+                <rect x="200" y="310" width="90" height="5" rx="2.5" class="f-line"/><rect x="330" y="310" width="60" height="5" rx="2.5" class="f-line"/><rect x="480" y="310" width="40" height="5" rx="2.5" class="f-signal"/>
+                <rect x="200" y="338" width="64" height="5" rx="2.5" class="f-line"/><rect x="330" y="338" width="72" height="5" rx="2.5" class="f-line"/><rect x="480" y="338" width="48" height="5" rx="2.5" class="f-line"/>
+              </svg>
+              <span class="badge">Concepto demostrativo</span>
+            </div>
+            <div class="project-body">
+              <p class="project-cat mono">Aplicación web · Panel administrativo</p>
+              <h3>Dashboard administrativo</h3>
+              <p>Un tablero para ver indicadores, consultar registros y gestionar usuarios desde un solo lugar. Los datos que se muestran son ficticios.</p>
+              <dl class="project-meta">
+                <div><dt>Funcionalidades</dt><dd>Indicadores de ejemplo · Tabla con filtros · Roles de usuario</dd></div>
+                <div><dt>Stack previsto</dt><dd class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">API REST</span></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== POR QUÉ MIREVEK ===================== -->
+    <section class="section" id="nosotros" data-nav="nosotros" aria-labelledby="nosotros-title">
+      <div class="container why-grid">
+        <div class="why-side" data-reveal>
+          <p class="section-label mono">04 — Nosotros</p>
+          <h2 id="nosotros-title">¿Por qué elegir Mirevek?</h2>
+          <p class="section-lead">Somos un estudio de desarrollo web y soluciones digitales. Trabajamos para que entiendas qué se construye, cuánto cuesta y cómo se mantiene.</p>
+          <div class="honest-note">
+            <p class="mono">Lo que no prometemos</p>
+            <p>No garantizamos posiciones en Google, ventas ni resultados comerciales: dependen de muchos factores fuera del sitio. Sí nos comprometemos con lo que está bajo nuestro control: el alcance acordado, la calidad técnica y la comunicación.</p>
+          </div>
+        </div>
+        <ul class="why-list">
+          <li class="why-item" data-reveal><span class="mono">01</span><div><h3>Soluciones a la medida de tu negocio</h3><p>Partimos de lo que necesitas lograr, no de una plantilla que ya existía.</p></div></li>
+          <li class="why-item" data-reveal><span class="mono">02</span><div><h3>Comunicación directa</h3><p>Hablas con quien está construyendo tu proyecto y recibes respuestas claras, sin tecnicismos innecesarios.</p></div></li>
+          <li class="why-item" data-reveal><span class="mono">03</span><div><h3>Diseño responsive</h3><p>Se diseña primero para el teléfono y se adapta a tablets y computadoras.</p></div></li>
+          <li class="why-item" data-reveal><span class="mono">04</span><div><h3>Código mantenible</h3><p>Estructura ordenada y documentada para que el proyecto pueda crecer o cambiar de manos sin empezar de cero.</p></div></li>
+          <li class="why-item" data-reveal><span class="mono">05</span><div><h3>Transparencia en precios y alcance</h3><p>Todo lo que se incluye y lo que no, por escrito antes de empezar.</p></div></li>
+          <li class="why-item" data-reveal><span class="mono">06</span><div><h3>Atención personalizada</h3><p>Cada proyecto recibe seguimiento y revisiones contigo en cada etapa.</p></div></li>
+          <li class="why-item" data-reveal><span class="mono">07</span><div><h3>Pruebas antes de entregar</h3><p>Revisamos funcionamiento, rendimiento, accesibilidad y compatibilidad antes de publicar.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section--alt" id="faq" data-nav="contacto" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <header data-reveal>
+          <p class="section-label mono">05 — Preguntas frecuentes</p>
+          <h2 id="faq-title">Antes de escribirnos, quizá esto te ayude.</h2>
+        </header>
+        <div class="faq-list" data-reveal>
+          <details class="faq-item">
+            <summary>¿Cuánto cuesta desarrollar una página web?</summary>
+            <div class="faq-answer"><p>Depende del alcance: cuántas páginas necesitas, qué funciones debe tener, si el contenido ya existe y cuánto diseño personalizado requiere. Por eso no publicamos una tarifa única.</p><p>Después de conocer tu proyecto te enviamos una propuesta por escrito con precio, plazos y entregables. Así sabes exactamente qué estás contratando.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cuánto tiempo tarda un proyecto?</summary>
+            <div class="faq-answer"><p>Una landing page suele requerir menos tiempo que un sitio de varias páginas o una aplicación. También influye lo rápido que se entregue el contenido y se aprueben las revisiones. El plazo se define por escrito en la etapa de planificación.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Necesito contratar un dominio?</summary>
+            <div class="faq-answer"><p>Sí. El dominio (por ejemplo, tuempresa.com) y el hosting son servicios aparte, normalmente de pago anual. Te ayudamos a elegirlos y configurarlos, y las cuentas deben quedar a tu nombre.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿La página funciona en teléfonos?</summary>
+            <div class="faq-answer"><p>Sí. Diseñamos primero para móviles y probamos el sitio en distintos tamaños de pantalla antes de entregarlo.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo modificar el contenido posteriormente?</summary>
+            <div class="faq-answer"><p>Sí. Definimos contigo desde el inicio cómo se actualizará: por tu cuenta, mediante un panel sencillo cuando el proyecto lo justifique, o con nuestro apoyo bajo un plan de mantenimiento.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Ofrecen mantenimiento?</summary>
+            <div class="faq-answer"><p>Sí. Ofrecemos actualizaciones, corrección de errores, mejoras y soporte técnico según el plan que acordemos. Lo que incluye cada plan se detalla por escrito.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué necesito proporcionar para comenzar?</summary>
+            <div class="faq-answer"><p>Información sobre tu negocio y lo que quieres lograr. Si ya los tienes, también logotipo, textos, fotografías y ejemplos de sitios que te gusten. Si algo falta, te ayudamos a definirlo y a priorizarlo.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿También desarrollan aplicaciones web?</summary>
+            <div class="faq-answer"><p>Sí: dashboards, sistemas administrativos, sistemas de reservas y aplicaciones personalizadas. Se trabajan por etapas, con versiones de revisión para validar cada avance.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo funcionan las auditorías?</summary>
+            <div class="faq-answer"><p>Revisamos rendimiento, SEO técnico y accesibilidad de tu sitio y te entregamos un informe con hallazgos priorizados y recomendaciones.</p><p>La revisión de seguridad solo se realiza con autorización escrita del titular del sitio y un alcance definido de antemano.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="section cta on-dark" data-nav="contacto" aria-labelledby="cta-title">
+      <div class="container" data-reveal>
+        <p class="section-label mono">06 — Empecemos</p>
+        <h2 id="cta-title">¿Tienes un proyecto en mente?</h2>
+        <p>Cuéntanos qué necesitas. Revisamos tu caso y te respondemos con los siguientes pasos y una propuesta por escrito.</p>
+        <div class="cta-actions">
+          <a class="btn" href="#formulario">Solicitar cotización <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" data-whatsapp hidden>Escribir por WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section class="section" id="contacto" data-nav="contacto" aria-labelledby="contacto-title">
+      <div class="container contact-grid">
+        <div class="contact-aside" data-reveal>
+          <div>
+            <p class="section-label mono">07 — Contacto</p>
+            <h2 id="contacto-title">Hablemos de tu proyecto.</h2>
+          </div>
+          <div class="channels">
+            <div class="channel"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><div><strong>Correo</strong><a href="mailto:mirevek@mirevek.com" data-email data-email-text>mirevek@mirevek.com</a></div></div>
+          </div>
+          <div>
+            <p class="next-steps-title mono">Qué pasa después</p>
+            <ol class="next-steps">
+              <li>Leemos tu mensaje y revisamos qué necesitas.</li>
+              <li>Te escribimos para aclarar dudas, si las hay.</li>
+              <li>Te enviamos una propuesta por escrito con alcance, plazos y presupuesto.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="form-card" id="formulario" data-reveal data-delay="1">
+          <form class="form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Nombre</label>
+                <input class="input" id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-error">
+                <p class="field-error" id="name-error"></p>
+              </div>
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input class="input" id="email" name="email" type="email" autocomplete="email" maxlength="120" inputmode="email" required aria-describedby="email-error">
+                <p class="field-error" id="email-error"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="company">Empresa <span class="optional">(opcional)</span></label>
+              <input class="input" id="company" name="company" type="text" autocomplete="organization" maxlength="100" aria-describedby="company-error">
+              <p class="field-error" id="company-error"></p>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="service">Tipo de servicio</label>
+                <select class="input" id="service" name="service" required aria-describedby="service-error">
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option>Desarrollo web</option>
+                  <option>Aplicación web</option>
+                  <option>Auditoría web</option>
+                  <option>Mantenimiento</option>
+                  <option>Otro / no estoy seguro</option>
+                </select>
+                <p class="field-error" id="service-error"></p>
+              </div>
+              <div class="field">
+                <label for="budget">Presupuesto aproximado <span class="optional">(opcional)</span></label>
+                <select class="input" id="budget" name="budget">
+                  <option value="">Prefiero definirlo contigo</option>
+                  <option>Menos de US$ 500</option>
+                  <option>US$ 500 – 1,500</option>
+                  <option>US$ 1,500 – 5,000</option>
+                  <option>Más de US$ 5,000</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Describe tu proyecto</label>
+              <textarea class="input" id="message" name="message" rows="5" maxlength="3000" required aria-describedby="message-error message-hint"></textarea>
+              <p class="form-help" id="message-hint">Qué quieres lograr, para quién y, si lo tienes, un plazo deseado.</p>
+              <p class="field-error" id="message-error"></p>
+            </div>
+            <div class="hp" aria-hidden="true"><label for="website">Sitio web</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+            <div class="form-footer">
+              <div class="field">
+                <label class="check" for="consent"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error"><span>He leído y acepto la <a href="privacidad/">política de privacidad</a>. Usaremos estos datos solo para responder a tu solicitud.</span></label>
+                <p class="field-error" id="consent-error"></p>
+              </div>
+              <button class="btn" type="submit"><span class="btn-label">Enviar solicitud</span> <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              <p class="form-help" id="form-help">Te responderemos al correo que indiques.</p>
+            </div>
+          </form>
+          <div class="form-fallback" id="form-fallback">
+            <p id="form-fallback-text"></p>
+            <button class="btn btn--ghost btn--sm" type="button" id="copy-message">Copiar mensaje</button>
+          </div>
+          <div class="form-success" id="form-success" tabindex="-1" role="status">
+            <span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+            <h3>¡Gracias por escribirnos!</h3>
+            <p id="form-success-text"></p>
+          </div>
+          <noscript><p class="form-help">El formulario necesita JavaScript. Escríbenos directamente a <a href="mailto:mirevek@mirevek.com">mirevek@mirevek.com</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#inicio" aria-label="Mirevek, volver al inicio">
+            <svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><rect width="34" height="34" rx="7" class="f-ink"/><path d="M9 25V10l8 10 8-10v15" class="f-none s-paper" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/><rect x="22.4" y="6.6" width="5.2" height="5.2" class="f-signal"/></svg>
+            <span>MIREVEK<span class="brand-dot">.</span></span>
+          </a>
+          <p>Desarrollo web y soluciones digitales para negocios en República Dominicana y el exterior.</p>
+        </div>
+        <nav aria-label="Navegación del pie">
+          <h2 class="footer-title">Navegación</h2>
+          <ul class="footer-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer-title">Servicios</h2>
+          <ul class="footer-list">
+            <li><a href="#servicios">Desarrollo web</a></li>
+            <li><a href="#servicios">Aplicaciones web</a></li>
+            <li><a href="#servicios">Auditorías web</a></li>
+            <li><a href="#servicios">Mantenimiento</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Contacto</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:mirevek@mirevek.com" data-email data-email-text>mirevek@mirevek.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Mirevek. Todos los derechos reservados.</p>
+        <ul>
+          <li><a href="privacidad/">Política de privacidad</a></li>
+          <li><a href="terminos/">Términos y condiciones</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
