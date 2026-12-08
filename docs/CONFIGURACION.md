@@ -58,7 +58,7 @@ Plan gratuito (según su página de precios al 7-dic-2026): 3,000 correos/mes y 
 
 Guarda la clave como Secret/Encrypt. No la agregues a las variables de build, porque el código la lee en tiempo de ejecución. Vuelve a desplegar para que las variables se apliquen.
 
-**Probar antes de tener el dominio final:** añade temporalmente el origen de prueba de tu Worker a `ALLOWED_ORIGINS`; si no, el envío se rechaza con `forbidden_origin`.
+**Orígenes permitidos:** `ALLOWED_ORIGINS` está en `wrangler.jsonc`. Incluye la URL `workers.dev` y los dominios finales separados por comas. Si pruebas desde un origen que no figure allí, el envío se rechaza con `forbidden_origin`.
 
 ## Paso 4 — El buzón que recibe
 

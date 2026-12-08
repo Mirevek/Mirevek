@@ -2,6 +2,9 @@
   "name": "mirevek",
   "main": "src/index.js",
   "compatibility_date": "2026-12-07",
+  "vars": {
+    "ALLOWED_ORIGINS": "https://mirevek.sohecrash88.workers.dev,https://mirevek.com,https://www.mirevek.com"
+  },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
