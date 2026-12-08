@@ -1,4 +1,4 @@
-# Solo para pruebas en tu computadora con:  npx wrangler pages dev public
+# Solo para pruebas en tu computadora con:  npx wrangler dev
 # Copia este archivo como .dev.vars (está en .gitignore y NO se sube a Git) y completa la clave.
 # En producción NO uses este archivo: crea el Secret en Cloudflare (ver docs/CONFIGURACION.md).
 RESEND_API_KEY=pon_aqui_tu_clave_de_resend

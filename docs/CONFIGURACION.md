@@ -1,4 +1,4 @@
-# Activar el envío del formulario a mirevek@mirevek.com (Cloudflare Pages)
+# Activar el envío del formulario a mirevek@mirevek.com (Cloudflare Workers)
 
 El formulario envía **todo su contenido** (nombre, correo, empresa, servicio, presupuesto y descripción) a `mirevek@mirevek.com`.
 
@@ -6,16 +6,18 @@ El formulario envía **todo su contenido** (nombre, correo, empresa, servicio, p
 - El correo del visitante va solo en **"Responder a"**: al pulsar *Responder* escribes directamente a esa persona.
 - No hay claves en el navegador. La clave vive como *Secret* en Cloudflare.
 
-Piezas: `functions/api/contact.js` (Cloudflare Pages Function, responde en `/api/contact`) + **Resend** (servicio que entrega el correo).
+Piezas: `src/index.js` (Worker que atiende `/api/contact` y sirve los archivos de `public/`), `functions/api/contact.js` (validación y envío) + **Resend** (servicio que entrega el correo).
 
 ---
 
-## Paso 1 — Publicar en Cloudflare Pages
+## Paso 1 — Conectar el repositorio a Cloudflare Workers
 
-Cloudflare solo ejecuta la carpeta `functions/` si el despliegue la incluye:
+El proyecto usa un Worker con Static Assets para servir el sitio y ejecutar el endpoint del formulario. `wrangler.jsonc` configura el nombre `mirevek-web`, el código de entrada `src/index.js` y la carpeta de assets `public/`.
 
-- **Conectando un repositorio de GitHub/GitLab** (recomendado): *Workers & Pages → Create → Pages → Connect to Git*. Framework: *None*. Build command: vacío. Output directory: **`public`** (importante: no la raíz).
-- **Subiendo el .zip directamente** ("Direct Upload" desde el panel): **no ejecuta las Functions**. Para usar el formulario hay que desplegar con Git o con `npx wrangler pages deploy public`.
+1. En *Workers & Pages*, crea o abre el Worker conectado al repositorio GitHub `Mirevek/Mirevek`.
+2. En *Settings → Build*, confirma que la rama de producción sea `main`, el directorio raíz sea la raíz del repositorio, el comando de build sea `node scripts/build.mjs` y el comando de deploy sea `npx wrangler deploy`.
+3. El nombre del Worker en Cloudflare debe coincidir con `name` en `wrangler.jsonc` (`mirevek`). Si Cloudflare le asignó otro nombre, cambia `name` para que coincida exactamente.
+4. Guarda y despliega. Los cambios posteriores en `main` iniciarán nuevos despliegues.
 
 ## Paso 2 — Resend (el servicio de envío)
 
@@ -45,7 +47,7 @@ Plan gratuito (según su página de precios al 7-dic-2026): 3,000 correos/mes y 
 
 ## Paso 3 — Variables en Cloudflare
 
-*Workers & Pages → tu proyecto → Settings → Variables and Secrets → Add*:
+*Workers & Pages → tu Worker → Settings → Variables and Secrets → Add* (variables de runtime):
 
 | Variable | Tipo | Valor | ¿Obligatoria? |
 |---|---|---|---|
@@ -54,9 +56,9 @@ Plan gratuito (según su página de precios al 7-dic-2026): 3,000 correos/mes y 
 | `CONTACT_FROM` | Text | `Mirevek Web <formulario@mirevek.com>` | No (valor por defecto) |
 | `ALLOWED_ORIGINS` | Text | `https://mirevek.com,https://www.mirevek.com` | No (valor por defecto) |
 
-Vuelve a desplegar para que las variables se apliquen.
+Guarda la clave como Secret/Encrypt. No la agregues a las variables de build, porque el código la lee en tiempo de ejecución. Vuelve a desplegar para que las variables se apliquen.
 
-**Probar antes de tener el dominio final:** añade temporalmente tu dirección `https://tu-proyecto.pages.dev` a `ALLOWED_ORIGINS`; si no, el envío se rechaza con `forbidden_origin`.
+**Probar antes de tener el dominio final:** añade temporalmente el origen de prueba de tu Worker a `ALLOWED_ORIGINS`; si no, el envío se rechaza con `forbidden_origin`.
 
 ## Paso 4 — El buzón que recibe
 
@@ -71,7 +73,7 @@ Vuelve a desplegar para que las variables se apliquen.
 3. Revisa la bandeja de `mirevek@mirevek.com` (y spam la primera vez).
 4. Pulsa *Responder*: el destinatario debe ser el correo del visitante.
 
-Si aparece "No pudimos enviar el formulario", mira *Workers & Pages → tu proyecto → Functions → Real-time logs*:
+Si aparece "No pudimos enviar el formulario", mira los logs del Worker en *Workers & Pages → tu Worker → Observability*:
 
 - `not_configured` → falta `RESEND_API_KEY` (o falta redesplegar).
 - `send_failed` → Resend rechazó el envío: dominio sin verificar o clave incorrecta.
@@ -90,7 +92,7 @@ Si aparece "No pudimos enviar el formulario", mira *Workers & Pages → tu proye
 
 ## Alternativa sin Resend
 
-Cloudflare Email Routing permite enviar a direcciones verificadas, pero **las Pages Functions no pueden usarlo directamente**: exige un Worker aparte y construir el mensaje MIME a mano. Es viable, pero más complejo; por eso la guía usa Resend.
+Cloudflare Email Routing sirve para recibir y reenviar correo; no sustituye el servicio de envío usado por este formulario. Por eso esta guía usa Resend.
 
 ## Pruebas
 
