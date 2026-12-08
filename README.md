@@ -30,3 +30,4 @@ docs/CONFIGURACION.md ← guía paso a paso del correo y del despliegue
 - [ ] Añadir las URL de redes sociales en `config.js`, si existen.
 - [ ] Sustituir los proyectos conceptuales por casos reales cuando los haya.
 - [ ] Si el dominio no es `mirevek.com`, cambiarlo en `index.html`, `sitemap.xml`, `robots.txt`, `404.html` y las páginas legales.
+# Mirevek
